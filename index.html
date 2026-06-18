@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs | Project 2 - Responsive Web Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================================
+    NAVIGATION
+    ================================= -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <span>Decode<span class="highlight">Labs</span></span>
+            </div>
+            
+            <button class="hamburger" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li role="none"><a href="#home" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" role="menuitem">About</a></li>
+                <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ================================
+    HOME / HERO SECTION
+    ================================= -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <h1>Content is <span class="highlight">Like Water</span></h1>
+            <p>Building responsive architectures from the content out. Design that flows seamlessly across every screen — just like water takes the shape of its container.</p>
+            <a href="#projects" class="btn-primary">Explore Projects</a>
+        </div>
+    </section>
+
+    <!-- ================================
+    ABOUT SECTION
+    ================================= -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Mobile-<span class="highlight">First</span> Strategy</h2>
+            <p class="section-subtitle">Breakpoints are bridges, not fences. Building from the smallest screen up.</p>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">🌊</div>
+                    <h3>Content is Like Water</h3>
+                    <p>Content flows naturally into any container size. Design systems should be fluid, not fixed.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">🌉</div>
+                    <h3>Breakpoints are Bridges</h3>
+                    <p>Not fences. They help content transition gracefully across devices.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">📐</div>
+                    <h3>Flexbox Specialist</h3>
+                    <p>One-dimensional specialist for arranging items in rows or columns with ease.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">🏗️</div>
+                    <h3>CSS Grid Architect</h3>
+                    <p>Two-dimensional architect for creating complex layouts with rows and columns.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Architectural Harmony</h3>
+                    <p>Grid + Flexbox working together to create responsive, maintainable layouts.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">📱</div>
+                    <h3>Designing for Thumbs</h3>
+                    <p>Precision: Mouse &gt; Finger. Touch targets must be at least 44px.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+    PROJECTS SECTION
+    ================================= -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Implementation <span class="highlight">Checklist</span></h2>
+            <p class="section-subtitle">Project 2: The Art of Fluidity — Building Responsive Architectures</p>
+
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-icon">📱</div>
+                    <h3>Responsive Web Layout</h3>
+                    <p>Build a webpage that works across different screen sizes using CSS media queries.</p>
+                    <ul class="checklist">
+                        <li>✅ Use CSS media queries</li>
+                        <li>✅ Responsive navigation</li>
+                        <li>✅ Proper spacing and alignment</li>
+                    </ul>
+                    <div class="skills-tag">
+                        <span>Responsive Design</span>
+                        <span>CSS Layout</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-icon">🎨</div>
+                    <h3>Fluid Typography</h3>
+                    <p>Using <code>clamp()</code> for text that scales beautifully across all viewport sizes.</p>
+                    <ul class="checklist">
+                        <li>✅ <code>clamp()</code> function</li>
+                        <li>✅ Viewport units (vw, vh)</li>
+                        <li>✅ Scalable type scale</li>
+                    </ul>
+                    <div class="skills-tag">
+                        <span>Typography</span>
+                        <span>CSS Functions</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-icon">♿</div>
+                    <h3>Accessibility is Non-Negotiable</h3>
+                    <p>Inclusive design principles that ensure your work is usable by everyone.</p>
+                    <ul class="checklist">
+                        <li>✅ ARIA labels and roles</li>
+                        <li>✅ Keyboard navigation</li>
+                        <li>✅ Color contrast compliance</li>
+                    </ul>
+                    <div class="skills-tag">
+                        <span>Accessibility</span>
+                        <span>Inclusive Design</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card">
+                    <div class="project-icon">🚀</div>
+                    <h3>Future-Proofing the Web</h3>
+                    <p>"Coding for the device that hasn't been invented yet."</p>
+                    <ul class="checklist">
+                        <li>✅ Container Queries</li>
+                        <li>✅ Progressive Enhancement</li>
+                        <li>✅ Modern CSS features</li>
+                    </ul>
+                    <div class="skills-tag">
+                        <span>Container Queries</span>
+                        <span>Future-Proof</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+    TOOLS & DOCUMENTATION SECTION
+    ================================= -->
+    <section id="tools" class="tools">
+        <div class="container">
+            <h2>Tools &amp; <span class="highlight">Documentation</span></h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <h3>📚 Documentation</h3>
+                    <ul>
+                        <li><a href="https://developer.mozilla.org" target="_blank">→ MDN Web Docs</a></li>
+                        <li><a href="https://css-tricks.com" target="_blank">→ CSS-Tricks</a></li>
+                        <li><a href="https://web.dev" target="_blank">→ web.dev</a></li>
+                    </ul>
+                </div>
+                <div class="tool-card">
+                    <h3>🛠️ Tools</h3>
+                    <ul>
+                        <li><a href="https://utopia.fyi/type/calculator/" target="_blank">→ Fluid Type Scale Calculator</a></li>
+                        <li><a href="https://caniuse.com" target="_blank">→ CanIUse.com</a></li>
+                        <li><a href="https://responsivebreakpoints.com" target="_blank">→ Responsive Breakpoints</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+    CONTACT SECTION
+    ================================= -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Let's <span class="highlight">Connect</span></h2>
+            <p class="section-subtitle">Have questions about responsive design? Reach out to us.</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-detail">
+                        <span class="contact-label">📞 Phone</span>
+                        <p><a href="tel:+918933006408">+91 89330 06408</a></p>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-label">📧 Email</span>
+                        <p><a href="mailto:decodelabs.tech@gmail.com">decodelabs.tech@gmail.com</a></p>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-label">📍 Location</span>
+                        <p>Greater Lucknow, India</p>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="contact-label">🌐 Website</span>
+                        <p><a href="https://www.decodelabs.tech" target="_blank">www.decodelabs.tech</a></p>
+                    </div>
+                    <a href="#" class="btn-secondary">Visit Website →</a>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" placeholder="Enter your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+    FOOTER
+    ================================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-brand">Decode<span class="highlight">Labs</span></p>
+                <p class="footer-text">Project 2: Industrial Training Kit | Batch 2026</p>
+                <p class="footer-text">&copy; 2026 DecodeLabs. Built with ❤️ for the future of the web.</p>
+                <p class="footer-quote">"The absolute best way to master Frontend Development is through hands-on practice, not just theory."</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
